@@ -1,0 +1,16 @@
+{
+  "name": "app-extension-only-template",
+  "version": "1.0.0",
+  "scripts": {
+    "shoplazza": "shoplazza",
+    "info": "shoplazza app info",
+    "dev": "shoplazza app dev",
+    "deploy": "shoplazza app deploy"
+  },
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "workspaces": [
+    "extensions/*"
+  ]
+}
